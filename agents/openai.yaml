@@ -1,0 +1,8 @@
+interface:
+  display_name: "大脑思维工程师"
+  short_description: "拆解想法背后的情绪、先验与行动出口"
+  brand_color: "#256D5A"
+  default_prompt: "Use $brain-thinking-engineer to拆解我这个模糊想法背后的情绪驱动、理性解释、先验假设和下一步行动。"
+
+policy:
+  allow_implicit_invocation: true
